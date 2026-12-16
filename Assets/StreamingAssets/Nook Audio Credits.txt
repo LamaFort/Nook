@@ -1,0 +1,126 @@
+NOOK · AUDIO CREDITS
+Sound effects sourced from public Freesound HQ previews.
+Changes: excerpt, mono conversion/resampling, filtering and level matching; one-shots faded, loops crossfaded.
+No endorsement by the listed authors is implied.
+
+hook-latch.wav — Mechanical switch (latch) 01 by xkeril
+https://freesound.org/people/xkeril/sounds/815492/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+hook-latch-alt.wav — Mechanical switch (latch) 03 by xkeril
+https://freesound.org/people/xkeril/sounds/815491/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+hook-miss.wav — wooden_rod_drop by loganzsound
+https://freesound.org/people/loganzsound/sounds/774269/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+hook-miss-alt.wav — Copper and Metal pieces dropping on hardwood surface by Rvgerxini
+https://freesound.org/people/Rvgerxini/sounds/477435/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+winch-reel.wav — Electric Power Ratchet High Speed Short by j_soundeffects
+https://freesound.org/people/j_soundeffects/sounds/847726/
+License: https://creativecommons.org/licenses/by/4.0/
+
+winch-reel-alt.wav — Electric toothbrush 1.wav by sangtao
+https://freesound.org/people/sangtao/sounds/190923/
+License: https://creativecommons.org/licenses/by/3.0/
+
+winch-payout.wav — toy ratchet.wav by monotraum
+https://freesound.org/people/monotraum/sounds/376195/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+winch-payout-alt.wav — Mechanical, ratchet, crank, tighten, small, clicking, slow, fast by Oldome
+https://freesound.org/people/Oldome/sounds/854140/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+suction-switch.wav — Small Button / Switch Click by mm4wood
+https://freesound.org/people/mm4wood/sounds/760624/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+suction-switch-alt.wav — Light Switch - Plastic - Turning On and Off by jaegrover
+https://freesound.org/people/jaegrover/sounds/413851/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+suction-seal.wav — Suction Pop by JoBot__
+https://freesound.org/people/JoBot__/sounds/523687/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+suction-seal-alt.wav — Suction tube with fade in and pop by Hazelr1ver
+https://freesound.org/people/Hazelr1ver/sounds/855977/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+suction-reject.wav — Blop sound by helloIJustWantSomeSounds
+https://freesound.org/people/helloIJustWantSomeSounds/sounds/609207/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+suction-reject-alt.wav — Air Puff by waymonds
+https://freesound.org/people/waymonds/sounds/817695/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+suction-low.wav — walkie_batterylow by T.I.B
+https://freesound.org/people/T.I.B/sounds/788713/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+suction-low-alt.wav — Notification Sound 2 by deadrobotmusic
+https://freesound.org/people/deadrobotmusic/sounds/750608/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+motor.wav — Hum, Small Motor Actual by CHallSmith
+https://freesound.org/people/CHallSmith/sounds/870709/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+tyres-wood.wav — Foley_Elements_Wood_Small-Wooden-Wheeled-Cart-Rolling-On-Wooden-Surface_Mono_192000.wav by Sonicquinn
+https://freesound.org/people/Sonicquinn/sounds/518790/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+landing.wav — Wooden Thud (Mono) by Breviceps
+https://freesound.org/people/Breviceps/sounds/449955/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+winch-fire.wav — Toy Train Couple Up by RICHERlandTV
+https://freesound.org/people/RICHERlandTV/sounds/407439/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+winch-return.wav — Toy Train Couple Up by RICHERlandTV
+https://freesound.org/people/RICHERlandTV/sounds/407439/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+winch-tension.wav — R25-13-Pluck Rubber Band.wav by craigsmith
+https://freesound.org/people/craigsmith/sounds/481898/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+suction-pump.wav — Hum, Small Motor, Synthesized by CHallSmith
+https://freesound.org/people/CHallSmith/sounds/870710/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+suction-release.wav — Air release by davidlay1
+https://freesound.org/people/davidlay1/sounds/416080/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+train.wav — Model/toy train set by robindouglasjohnson
+https://freesound.org/people/robindouglasjohnson/sounds/698992/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+turnout.wav — Click - Wooden 2 by GameAudio
+https://freesound.org/people/GameAudio/sounds/220196/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+station.wav — Desk Bell by ChrisGrundlingh
+https://freesound.org/people/ChrisGrundlingh/sounds/765637/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+clock.wav — Clock Ticking by jstarrcreative
+https://freesound.org/people/jstarrcreative/sounds/622733/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+traffic.wav — Distant Traffic.wav by anjuoh
+https://freesound.org/people/anjuoh/sounds/189862/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+Gameplay music
+Forget Me Not by Kistol
+Original file: forget_me_not_in_f_major_looped.ogg
+https://opengameart.org/content/forget-me-not
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/

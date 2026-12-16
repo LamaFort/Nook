@@ -1,0 +1,7 @@
+{
+  "name": "Nook.PlayModeTests",
+  "references": ["Nook.Runtime", "Unity.XR.CoreUtils", "Unity.XR.Interaction.Toolkit", "Unity.InputSystem", "UnityEngine.UI", "MOZA"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+  "autoReferenced": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Nook.Runtime",
+  "rootNamespace": "Nook",
+  "references": [
+    "Unity.InputSystem",
+    "UnityEngine.UI",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.XR.Interaction.Toolkit",
+    "4DOF",
+    "MOZA",
+    "ThrustmasterT16000M"
+  ],
+  "autoReferenced": true
+}

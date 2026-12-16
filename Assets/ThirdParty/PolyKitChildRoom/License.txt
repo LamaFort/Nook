@@ -1,0 +1,111 @@
+Game Asset License
+USER LICENSE
+Version 1.0 — 12 October 2026
+
+The following terms govern the use of the ASSETS (the files and resources covered by this license) in PRODUCTS (anything created using the assets).
+
+By purchasing, downloading, or using the assets, you agree to the following terms.
+
+1. Usage Rights
+
+A purchased license grants permission to use the assets in unlimited personal and commercial products.
+
+Examples of permitted usage include:
+
+• Video games
+• Illustrations
+• YouTube videos
+• Applications
+• Other creative works
+
+2. Commercial Use
+
+The assets may be used in commercial products, including products sold for profit.
+
+You may sell, monetize, and distribute games and other permitted products that incorporate the assets without paying additional royalties to the copyright holder.
+
+3. Physical Merchandise
+
+The assets may not be used as the primary visual content of physical merchandise, including but not limited to:
+
+• Clothing
+• Posters and prints
+• Mugs
+• Stickers
+• Trading cards
+• Similar physical products
+
+4. Modification
+
+The assets may be modified, edited, recolored, resized, or combined with other assets as necessary for the development of a product.
+
+Modified assets remain subject to all terms of this license.
+
+5. Redistribution and Reselling
+
+The assets may not be:
+
+• Resold or redistributed as standalone assets.
+• Shared or distributed as standalone files.
+• Included in another asset pack, bundle, or resource library.
+• Made available for others to download, extract, or reuse separately from a permitted product.
+• Repackaged or redistributed as competing assets, including modified versions of the original assets.
+
+These restrictions apply whether the assets are modified or unmodified, and whether the redistribution is commercial or free of charge.
+
+Purchasing a license does not grant ownership of the original assets or the right to distribute them independently.
+
+6. Artificial Intelligence, Machine Learning, and Generative Content
+
+The assets may not be used to train, fine-tune, evaluate, or otherwise contribute to artificial intelligence systems, machine learning models, or datasets (including large language models).
+
+The assets may not be incorporated into software, services, or systems that automatically generate or distribute derivative assets, artwork, or other products for third parties.
+
+These restrictions do not prohibit the use of the assets in AI-assisted or AI-generated games and other permitted products, provided that the assets themselves are not used for prohibited training purposes or redistributed in violation of this license.
+
+7. Blockchain, NFTs, Cryptocurrency, and Web3
+
+The assets may not be used in any blockchain-based project, cryptocurrency-related project, non-fungible token (NFT), Web3 application, or similar technology.
+
+This restriction applies to both original and modified versions of the assets.
+
+8. Transferability
+
+This license is non-transferable.
+
+The purchaser may not sell, assign, transfer, sublicense, or otherwise grant this license to another person or entity.
+
+Purchasing the assets grants usage rights only under the terms of this license and does not transfer ownership of the assets or their intellectual property rights.
+
+9. Attribution
+
+Attribution is not required.
+
+You are welcome to credit the copyright holder, but there is no obligation to do so.
+
+10. Intellectual Property
+
+The original assets and all associated intellectual property rights remain the property of the copyright holder.
+
+This license grants permission to use the assets under the stated conditions. It does not transfer copyright or ownership to the purchaser.
+
+11. Termination
+
+Violation of this license terminates all rights granted herein. Upon termination, you must cease all use of the assets and destroy any copies in your possession.
+
+12. Disclaimer
+
+The assets are provided "as is", without warranties of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, and non-infringement, to the extent permitted by applicable law.
+
+To the extent permitted by applicable law, the copyright holder shall not be liable for claims, damages, or other liabilities arising from the use of, or inability to use, the assets.
+
+13. Alternative Licensing
+
+If you wish to use the assets under different licensing terms or require permission for a use not permitted by this license, please contact the copyright holder directly to discuss a separate licensing agreement.
+
+Contact: https://FancyFatFrog.com/contact
+
+Any alternative licensing arrangement must be agreed upon separately by the copyright holder.
+
+Copyright © 2026 Fancy Fat Frog. All rights reserved.
+FancyFatFrog.com
